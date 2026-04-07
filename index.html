@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek Kumar - Software Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Abhishek Kumar</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Abhishek Kumar</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#stats" onclick="toggleMenu()">Stats</a></li>
+          <li><a href="#work" onclick="toggleMenu()">Work</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#achievements" onclick="toggleMenu()">Achievements</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/Profile.png" alt="Abhishek Kumar Profile Picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hey, I'm</p>
+        <h1 class="title">Abhishek Kumar</h1>
+        <p class="section__text__p2">Software Engineer - Full Stack Developer</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/Abhishek_Kumar.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/in/abhishek-kumar-6775171a0/'"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/abhikr756'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/AboutPic.png"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>3+ Years <br />Full Stack Development</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Education</h3>
+              <p>B.Tech in Computer Science<br />AKTU, CGPA: 8.58</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              I'm a passionate Full Stack Developer with 3+ years of experience building scalable web applications. I love transforming ideas into elegant, functional solutions using modern technologies like Java, Spring Boot, and Angular. Beyond backend and frontend development, I'm diving deep into AI and cloud technologies to create intelligent, automated systems. When I'm not coding, I'm exploring the latest tech trends and pushing the boundaries of what's possible.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#stats'"
+      />
+    </section>
+    <section id="stats">
+      <p class="section__text__p1">By The Numbers</p>
+      <h1 class="title">Quick Stats</h1>
+      <div class="stats-container">
+        <div class="stat-card">
+          <h2 class="stat-value">3+</h2>
+          <p class="stat-label">Years Experience</p>
+        </div>
+        <div class="stat-card">
+          <h2 class="stat-value">15+</h2>
+          <p class="stat-label">Technologies</p>
+        </div>
+        <div class="stat-card">
+          <h2 class="stat-value">10+</h2>
+          <p class="stat-label">Scalable Apps</p>
+        </div>
+        <div class="stat-card">
+          <h2 class="stat-value">350+</h2>
+          <p class="stat-label">LeetCode Solutions</p>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#work'"
+      />
+    </section>
+    <section id="work">
+      <p class="section__text__p1">Career Journey</p>
+      <h1 class="title">Work Experience</h1>
+      <div class="experience-timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Senior Software Engineer</h3>
+            <p class="company">Accenture • Dec 2025 - Present</p>
+            <p class="description">Developing backend microservices for large-scale telecom platforms using Java, Spring Boot, and AWS. Building event-driven workflows with Lambda & Step Functions, implementing infrastructure automation with Terraform, and exploring AI/Agentic solutions for automation.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">Microservices</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Software Engineer</h3>
+            <p class="company">Nagarro • Mar 2023 - Dec 2025</p>
+            <p class="description">Developed and maintained scalable enterprise applications with full-stack expertise. Designed RESTful APIs in microservices architecture, improved response times by 30%. Implemented CI/CD pipelines with GitHub Actions & Jenkins, accelerating deployment by 40%.</p>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Angular</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Languages & Frameworks</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Java</h3>
+                  <p>Expert</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Spring Boot</h3>
+                  <p>Expert</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Angular</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>React</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>TypeScript</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Python</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Cloud & Tools</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>AWS</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Azure</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Docker & Kubernetes</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Terraform</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Git & GitHub</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CI/CD - Jenkins, GitHub Actions</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Redis & Kafka</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Generative AI & LLMs</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Featured Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-1.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Automotive Retail & Digital Marketing Platform</h2>
+            <p class="project-description">Developed a scalable enterprise platform managing inventory, pricing, and marketing workflows. Built reusable Angular components, optimized API performance with Redis caching (25% improvement), and integrated AWS S3 for media storage (40% faster loading).</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Angular</span>
+              <span>AWS S3</span>
+              <span>Redis</span>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-2.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Senior Care Management Portal</h2>
+            <p class="project-description">Built a full-stack SaaS portal for elderly care operations with JWT-secured APIs and encrypted S3 document storage. Designed normalized MySQL schemas for complex care session tracking. Integrated Kafka for asynchronous communication and achieved 85% test coverage.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Angular</span>
+              <span>MySQL</span>
+              <span>Kafka</span>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-3.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">AI Developer Assistant (Agentic AI)</h2>
+            <p class="project-description">Created an intelligent AI assistant capable of understanding natural language prompts and generating contextual code. Integrated LLM APIs with LangChain for multi-step reasoning workflows, implemented semantic search with vector embeddings for intelligent repository querying.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>LangChain</span>
+              <span>OpenAI API</span>
+              <span>Vector DB</span>
+              <span>LLM</span>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-4.png"
+                alt="Project 4"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Banking System (Microservices MVP)</h2>
+            <p class="project-description">Architected a modular microservices MVP simulating core banking operations. Implemented service discovery with Eureka, centralized configuration with Spring Cloud Config, and integrated API Gateway with global exception handling.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Eureka</span>
+              <span>MySQL</span>
+              <span>Microservices</span>
+            </div>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/abhikr756/Microservices'"
+              >
+                Github
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#achievements'"
+      />
+    </section>
+    <section id="achievements">
+      <p class="section__text__p1">Recognition & Milestones</p>
+      <h1 class="title">Achievements</h1>
+      <div class="achievements-container">
+        <div class="achievement-card">
+          <div class="achievement-icon">🏆</div>
+          <h3>Best Performer Award</h3>
+          <p>Recognized at Nagarro for consistently delivering high-quality features and exceptional project communication.</p>
+        </div>
+        <div class="achievement-card">
+          <div class="achievement-icon">💻</div>
+          <h3>LeetCode 3.5⭐ Rating</h3>
+          <p>Solved 350+ problems on LeetCode with consistent strong performance. <a href="https://leetcode.com/u/sri_abhi_/">View Profile →</a></p>
+        </div>
+        <div class="achievement-card">
+          <div class="achievement-icon">⚡</div>
+          <h3>40% CI/CD Improvement</h3>
+          <p>Optimized deployment pipelines across services, reducing deployment time by 40% while maintaining code reliability.</p>
+        </div>
+        <div class="achievement-card">
+          <div class="achievement-icon">🎓</div>
+          <h3>AKTU Graduate</h3>
+          <p>B.Tech in Computer Science & Engineering with stellar performance (CGPA: 8.58).</p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Let's Build Something Amazing</h1>
+      <p class="contact-subtitle">I'm always eager to collaborate on exciting projects and discuss innovative solutions. Whether you have a project in mind or just want to connect, feel free to reach out!</p>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:abhikr756@gmail.com">Email: abhikr756@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://linkedin.com/in/abhishek-kumar-6775171a0/">LinkedIn Profile</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/github.png"
+            alt="GitHub icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://github.com/abhikr756">GitHub Profile</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#stats">Stats</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#experience">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2026 Abhishek Kumar. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
